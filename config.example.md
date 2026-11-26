@@ -1,28 +1,35 @@
 # disk-cleanup config
 
-Copy this file to `~/.config/disk-cleanup/config.md` (or point `DISK_CLEANUP_CONFIG` at another path) and edit it.
-It is plain Markdown: Claude reads it before each cleanup. Everything here is optional.
+Copy to `~/.config/disk-cleanup/config.md` (Windows: `%USERPROFILE%\.config\disk-cleanup\config.md`),
+or point `DISK_CLEANUP_CONFIG` at another path. Plain Markdown, everything optional.
+See docs/configuration.md.
 
 ## Roots
-Directories that contain your git repos (scanned up to 5 levels deep).
+Folders that contain your git repos (scanned 5 levels deep).
 - `~/code`
 
 ## Language
-Leave empty to reply in whatever language you write in (English by default).
+Empty = reply in whatever language you write in (English by default).
 -
 
-## Never delete / never offer
+## Never delete
 Paths Claude must not delete or even suggest, on top of the built-in list.
-- `~/code/my-app/data` (local datasets)
+- `~/code/my-app/data`
 
 ## Keep
-- Node: keep the nvm default plus 20.x
-- Android AVDs: keep `Pixel_8_API_35`
-- iOS simulator runtimes: keep the current one plus the previous major
-- Apps/games I want to keep:
+- Node: nvm default + 20.x
+- Android AVDs:
+- iOS simulator runtimes: current + previous major
+- WSL distros:
+- Apps / games:
 
-## Docker
-- Backend: OrbStack | Docker Desktop | Colima
+## Containers
+- Engines: Docker Desktop | OrbStack | Colima | Rancher Desktop | Podman
+- Volumes / clusters to keep:
+
+## Thresholds
+- Stale repo after: 30 days
+- Active worktree window: 3 hours
 
 ## History
 Claude can append a line here after each run.
