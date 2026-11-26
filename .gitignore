@@ -1,0 +1,3 @@
+# personal config must never be committed
+config.md
+.DS_Store
