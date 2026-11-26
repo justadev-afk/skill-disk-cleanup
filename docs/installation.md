@@ -15,6 +15,26 @@ The skill is a folder that Claude Code loads from its skills directory. The fold
 
 ---
 
+## Quick install with npx (macOS, Linux, WSL, Windows)
+Uses the [`skills`](https://github.com/vercel-labs/skills) CLI. Requires Node.js 22.20 or later.
+
+```bash
+# for all your projects (user-level, ~/.claude/skills)
+npx skills add justadev-afk/skill-disk-cleanup -g -a claude-code
+
+# only for the current project (.claude/skills)
+npx skills add justadev-afk/skill-disk-cleanup -a claude-code
+```
+Drop `-a claude-code` to pick other agents interactively. Add `-y` to skip prompts.
+
+```bash
+npx skills list                          # installed skills
+npx skills update                        # update
+npx skills remove -g disk-cleanup        # uninstall (drop -g for a project install)
+```
+
+---
+
 ## macOS / Linux / WSL
 
 ### Option A: clone + symlink (recommended)

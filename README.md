@@ -98,6 +98,16 @@ Remove these 10? Dirty ones are stashed first. (yes / pick / skip)
 
 ## 📦 Installation
 
+### ⚡ One command (any OS)
+
+```bash
+npx skills add justadev-afk/skill-disk-cleanup -g -a claude-code
+```
+
+Uses the [`skills`](https://github.com/vercel-labs/skills) CLI (Node.js 22.20+). `-g` installs it for all your projects; drop it to install into the current project only. Update with `npx skills update`, remove with `npx skills remove -g disk-cleanup`.
+
+### Manual (git clone)
+
 The folder must end up as `~/.claude/skills/disk-cleanup` (Windows: `%USERPROFILE%\.claude\skills\disk-cleanup`).
 
 **macOS / Linux / WSL**
